@@ -1,0 +1,10 @@
+[Unit]
+Description=Turns on/off the LEDs on Synology DS216j NAS based on actions of the hd-idle service
+Requires=hd-idle.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/diskstation-ledd.sh
+
+[Install]
+WantedBy=multi-user.target
